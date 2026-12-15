@@ -15,6 +15,14 @@ M.Tech by Research in Computer Science, Delhi Technological University
 
 </div>
 
+## About Me
+
+I'm a mathematically grounded machine learning engineer and researcher interested in understanding how models learn, behave, and fail. My background spans machine learning, deep learning, NLP, probability, statistics, linear algebra, and optimization. I enjoy connecting these foundations to practical problems and building systems that are not only effective, but also reliable and measurable.
+
+My work has covered deep-learning-based audio-text alignment, LLM-assisted annotation, learning-to-rank and recommendation systems, biomedical NLP, and statistical monitoring of LLM behaviour. In research, I explore structured prediction and the dynamics of Mixture-of-Experts and state-space models. I'm particularly interested in model evaluation, optimization, and the design of methods that improve performance without losing sight of efficiency or reliability.
+
+Beyond ML, I enjoy reading, cooking, and getting lost in a good novel. I'm always interested in connecting with people working on applied machine learning, NLP, and research-driven AI engineering.
+
 ## Projects
 
 <table>
