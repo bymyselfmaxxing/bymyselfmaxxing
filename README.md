@@ -8,10 +8,10 @@ M.Tech by Research in Computer Science, Delhi Technological University
 
 <br>
 
-<a href="mailto:chandreshpandey.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/cheenu080"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/chandresh080"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://orcid.org/0009-0004-6969-9822"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
+<a href="mailto:chandreshpandey.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/cheenu080"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/chandresh080"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://orcid.org/0009-0004-6969-9822"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 
 </div>
 
@@ -21,32 +21,32 @@ M.Tech by Research in Computer Science, Delhi Technological University
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/chandresh080/postRL">PostRL</a></h3>
-<p><strong>LLM Post-Training · Reinforcement Learning</strong></p>
+<p><strong>LLM Post-Training | Reinforcement Learning</strong></p>
 <p>Fine-tuning Qwen2.5-1.5B-Instruct for constrained energy allocation. Combines 4-bit QLoRA supervised fine-tuning with GRPO and reward functions for demand, capacity, operating cost, and emissions.</p>
 <p><strong>85%</strong> held-out constraint satisfaction<br>
 <strong>65%</strong> out-of-distribution constraint satisfaction</p>
-<p><sub>Python · PyTorch · Transformers · TRL · PEFT</sub></p>
+<p><sub>Python | PyTorch | Transformers | TRL | PEFT</sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/chandresh080/llm-drift-monitor">LLM Drift Monitor</a></h3>
-<p><strong>LLM Evaluation · Statistical Monitoring</strong></p>
+<p><strong>LLM Evaluation | Statistical Monitoring</strong></p>
 <p>Monitors changes in LLM behaviour without requiring labelled production data. Uses canary prompts, sentence embeddings, distribution-shift measures, and statistical tests to identify response drift.</p>
-<p><sub>Python · SciPy · Sentence Transformers · FastAPI · MLflow · Docker</sub></p>
+<p><sub>Python | SciPy | Sentence Transformers | FastAPI | MLflow | Docker</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/chandresh080/promptseg">PromptSeg</a></h3>
-<p><strong>Computer Vision · Parameter-Efficient Fine-Tuning</strong></p>
+<p><strong>Computer Vision | Parameter-Efficient Fine-Tuning</strong></p>
 <p>Text-guided segmentation for drywall cracks and taping joints using CLIPSeg. Includes conversion of COCO polygons and bounding boxes into masks, followed by LoRA fine-tuning with BCE and Dice loss.</p>
 <p><strong>0.468 mIoU</strong> with approximately 995K trainable parameters</p>
-<p><sub>Python · PyTorch · OpenCV · CLIPSeg · LoRA</sub></p>
+<p><sub>Python | PyTorch | OpenCV | CLIPSeg | LoRA</sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/chandresh080/turing-attention">Turing Attention</a></h3>
-<p><strong>CUDA · GPU Performance Engineering</strong></p>
+<p><strong>CUDA | GPU Performance Engineering</strong></p>
 <p>An inference-only attention forward pass for NVIDIA Turing (SM75). Uses tiled computation and WMMA Tensor Core operations, with a PyTorch extension, correctness tests, benchmark scripts, and a Hugging Face integration example.</p>
-<p><sub>C++ · CUDA · PyTorch · WMMA</sub></p>
+<p><sub>C++ | CUDA | PyTorch | WMMA</sub></p>
 </td>
 </tr>
 </table>
@@ -54,7 +54,7 @@ M.Tech by Research in Computer Science, Delhi Technological University
 ## Experience
 
 **Applied Scientist Intern | Amazon India, Amazon Music**  
-*March 2026 to September 2026 · Bengaluru, India*
+*March 2026 to September 2026 | Bengaluru, India*
 
 - Built SyncCorrection, a deep-learning alignment model for lyric timestamp correction, achieving 85 ms median onset error and placing 97.1% of line starts within 500 ms.
 - Developed a dual-LLM annotation pipeline, evaluating seven models and reaching 73% evidence precision, 21 percentage points above baseline.
