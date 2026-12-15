@@ -6,83 +6,66 @@
 
 M.Tech by Research in Computer Science, Delhi Technological University
 
-<a href="mailto:chandreshpandey.work@gmail.com"><img src="https://img.shields.io/badge/email-contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://linkedin.com/in/cheenu080"><img src="https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/chandresh080"><img src="https://img.shields.io/badge/GitHub-code-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://orcid.org/0009-0004-6969-9822"><img src="https://img.shields.io/badge/ORCID-0009--0004--6969--9822-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
+<br>
+
+<a href="mailto:chandreshpandey.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/cheenu080"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/chandresh080"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://orcid.org/0009-0004-6969-9822"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
 
 </div>
 
-## Selected projects
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
 <h3><a href="https://github.com/chandresh080/postRL">PostRL</a></h3>
-<sub>LLM post-training · Reinforcement learning</sub>
-
-Fine-tuning Qwen2.5-1.5B-Instruct for energy allocation under demand, capacity, cost, and emissions constraints. The project combines 4-bit QLoRA supervised fine-tuning with GRPO reward design.
-
-**85%** constraint satisfaction on held-out tasks  
-**65%** on out-of-distribution scenarios
-
-<sub>Python / PyTorch / TRL / PEFT</sub>
-
+<p><strong>LLM Post-Training · Reinforcement Learning</strong></p>
+<p>Fine-tuning Qwen2.5-1.5B-Instruct for constrained energy allocation. Combines 4-bit QLoRA supervised fine-tuning with GRPO and reward functions for demand, capacity, operating cost, and emissions.</p>
+<p><strong>85%</strong> held-out constraint satisfaction<br>
+<strong>65%</strong> out-of-distribution constraint satisfaction</p>
+<p><sub>Python · PyTorch · Transformers · TRL · PEFT</sub></p>
 </td>
 <td width="50%" valign="top">
-
 <h3><a href="https://github.com/chandresh080/llm-drift-monitor">LLM Drift Monitor</a></h3>
-<sub>LLM evaluation · Statistical monitoring</sub>
-
-A monitoring pipeline for detecting changes in LLM behaviour without relying on labelled production data. Uses canary prompts, sentence embeddings, distribution comparisons, and statistical tests.
-
-<sub>Python / SciPy / FastAPI / MLflow</sub>
-
+<p><strong>LLM Evaluation · Statistical Monitoring</strong></p>
+<p>Monitors changes in LLM behaviour without requiring labelled production data. Uses canary prompts, sentence embeddings, distribution-shift measures, and statistical tests to identify response drift.</p>
+<p><sub>Python · SciPy · Sentence Transformers · FastAPI · MLflow · Docker</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
 <h3><a href="https://github.com/chandresh080/promptseg">PromptSeg</a></h3>
-<sub>Computer vision · Parameter-efficient fine-tuning</sub>
-
-Text-guided segmentation for drywall cracks and taping joints using CLIPSeg. Includes a pipeline for converting COCO annotations into masks and LoRA fine-tuning.
-
-**0.468 mIoU** with approximately 995K trainable parameters
-
-<sub>Python / PyTorch / OpenCV / CLIPSeg</sub>
-
+<p><strong>Computer Vision · Parameter-Efficient Fine-Tuning</strong></p>
+<p>Text-guided segmentation for drywall cracks and taping joints using CLIPSeg. Includes conversion of COCO polygons and bounding boxes into masks, followed by LoRA fine-tuning with BCE and Dice loss.</p>
+<p><strong>0.468 mIoU</strong> with approximately 995K trainable parameters</p>
+<p><sub>Python · PyTorch · OpenCV · CLIPSeg · LoRA</sub></p>
 </td>
 <td width="50%" valign="top">
-
 <h3><a href="https://github.com/chandresh080/turing-attention">Turing Attention</a></h3>
-<sub>CUDA · GPU performance engineering</sub>
-
-An inference-only attention forward pass for NVIDIA Turing (SM75), built around tiled computation and WMMA Tensor Core operations. Includes a PyTorch extension, correctness tests, benchmarks, and a Hugging Face integration example.
-
-The work focuses on adapting memory-efficient attention to Turing's hardware constraints. Performance claims are intentionally left to controlled benchmark results.
-
-<sub>C++ / CUDA / PyTorch / WMMA</sub>
-
+<p><strong>CUDA · GPU Performance Engineering</strong></p>
+<p>An inference-only attention forward pass for NVIDIA Turing (SM75). Uses tiled computation and WMMA Tensor Core operations, with a PyTorch extension, correctness tests, benchmark scripts, and a Hugging Face integration example.</p>
+<p><sub>C++ · CUDA · PyTorch · WMMA</sub></p>
 </td>
 </tr>
 </table>
 
 ## Experience
 
-**Applied Scientist Intern, Amazon India (Amazon Music)**  
-*March 2026 to September 2026 | Bengaluru, India*
+**Applied Scientist Intern | Amazon India, Amazon Music**  
+*March 2026 to September 2026 · Bengaluru, India*
 
 - Built SyncCorrection, a deep-learning alignment model for lyric timestamp correction, achieving 85 ms median onset error and placing 97.1% of line starts within 500 ms.
 - Developed a dual-LLM annotation pipeline, evaluating seven models and reaching 73% evidence precision, 21 percentage points above baseline.
 - Improved contextual-bandit recommendations using multi-label feedback, reducing content repetition by 40% and increasing diversity by 25%.
 
-**Data Engineer Intern, Gramrite Solutions**  
+**Data Engineer Intern | Gramrite Solutions**  
 *November 2022 to September 2023*
 
-- Built data collection and preprocessing workflows using Python, SQL, and web scraping.
-- Evaluated TabTransformer, SAINT, and TabPFN against gradient-boosting baselines.
+- Automated data collection and preprocessing using Python, SQL, and web scraping; maintained datasets and performed exploratory data analysis across data engineering and machine learning projects.
+- Developed and evaluated tabular models using TabTransformer, SAINT, and TabPFN, benchmarking them against XGBoost, LightGBM, and CatBoost through comparative evaluation and ablation studies.
+- Built a SmartIVR classification model using keypad interaction data, achieving approximately 91% accuracy.
 
 ## Publications
 
