@@ -4,7 +4,7 @@
 
 **Machine Learning | Deep Learning and Reinforcement Learning | NLP and LLMs**
 
-M.Tech by Research in Computer Science, Delhi Technological University
+M.Tech by Research in Computer Science, Delhi Technological University, India
 
 <br>
 
