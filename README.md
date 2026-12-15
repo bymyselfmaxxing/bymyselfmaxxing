@@ -17,11 +17,13 @@ M.Tech by Research in Computer Science, Delhi Technological University
 
 ## About Me
 
-I'm a mathematically grounded machine learning engineer and researcher interested in understanding how models learn, behave, and fail. My background spans machine learning, deep learning, NLP, probability, statistics, linear algebra, and optimization. I enjoy connecting these foundations to practical problems and building systems that are not only effective, but also reliable and measurable.
+I'm a machine learning engineer and researcher with a strong interest in the mathematical foundations of learning and their application to real-world problems. I enjoy working across **applied machine learning, deep learning, and reinforcement learning**, with a particular interest in how we can build models and learning systems that are effective, reliable, and computationally practical.
 
-My work has covered deep-learning-based audio-text alignment, LLM-assisted annotation, learning-to-rank and recommendation systems, biomedical NLP, and statistical monitoring of LLM behaviour. In research, I explore structured prediction and the dynamics of Mixture-of-Experts and state-space models. I'm particularly interested in model evaluation, optimization, and the design of methods that improve performance without losing sight of efficiency or reliability.
+My current interests include reinforcement learning and LLM post-training, NLP, model evaluation, and optimization. I'm especially drawn to problems where careful experimentation and mathematical reasoning can improve how a system learns or makes decisions. I also enjoy understanding model behaviour beyond headline metrics: why a method works, where it breaks, and how robustly it performs under changing conditions.
 
-Beyond ML, I enjoy reading, cooking, and getting lost in a good novel. I'm always interested in connecting with people working on applied machine learning, NLP, and research-driven AI engineering.
+My previous work and research have involved audio-text alignment, LLM-assisted annotation, recommendation and learning-to-rank, biomedical NLP, and statistical monitoring of LLM behaviour. These experiences have shaped my interest in developing applied ML systems while continuing to explore the ideas behind them.
+
+Outside technology, I enjoy reading, cooking, and getting lost in a good novel. Always happy to connect with people working on applied ML, reinforcement learning, NLP, and research-driven AI.
 
 ## Projects
 
