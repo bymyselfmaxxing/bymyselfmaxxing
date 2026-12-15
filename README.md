@@ -2,132 +2,102 @@
 
 # Chandresh Pandey
 
-### Machine Learning | Deep Learning and Reinforcement Learning | NLP and LLMs
+**Machine Learning | Deep Learning and Reinforcement Learning | NLP and LLMs**
 
-**M.Tech by Research in Computer Science**  
-Delhi Technological University
+M.Tech by Research in Computer Science, Delhi Technological University
 
-<a href="mailto:chandreshpandey.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://linkedin.com/in/cheenu080"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/chandresh080"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://scholar.google.com/"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+<a href="mailto:chandreshpandey.work@gmail.com"><img src="https://img.shields.io/badge/email-contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://linkedin.com/in/cheenu080"><img src="https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/chandresh080"><img src="https://img.shields.io/badge/GitHub-code-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://orcid.org/0009-0004-6969-9822"><img src="https://img.shields.io/badge/ORCID-0009--0004--6969--9822-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
 
 </div>
 
----
-
-## 🚀 Featured Projects
+## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [PostRL](https://github.com/chandresh080/postRL)
+<h3><a href="https://github.com/chandresh080/postRL">PostRL</a></h3>
+<sub>LLM post-training · Reinforcement learning</sub>
 
-**Reinforcement Learning for LLM Post-Training**
+Fine-tuning Qwen2.5-1.5B-Instruct for energy allocation under demand, capacity, cost, and emissions constraints. The project combines 4-bit QLoRA supervised fine-tuning with GRPO reward design.
 
-Fine-tuning Qwen2.5-1.5B-Instruct with 4-bit QLoRA and GRPO for constrained energy-allocation tasks.
+**85%** constraint satisfaction on held-out tasks  
+**65%** on out-of-distribution scenarios
 
-- 85% constraint satisfaction on held-out tasks
-- 65% on out-of-distribution scenarios
-- Trained across 2 × T4 GPUs
-
-<sub>Python · PyTorch · Transformers · TRL · PEFT</sub>
+<sub>Python / PyTorch / TRL / PEFT</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 [LLM Drift Monitor](https://github.com/chandresh080/llm-drift-monitor)
+<h3><a href="https://github.com/chandresh080/llm-drift-monitor">LLM Drift Monitor</a></h3>
+<sub>LLM evaluation · Statistical monitoring</sub>
 
-**Statistical Monitoring of LLM Behaviour**
+A monitoring pipeline for detecting changes in LLM behaviour without relying on labelled production data. Uses canary prompts, sentence embeddings, distribution comparisons, and statistical tests.
 
-Detecting changes in model responses using canary prompts, embedding distributions, and statistical tests.
-
-<sub>Python · SciPy · FastAPI · MLflow · Docker</sub>
+<sub>Python / SciPy / FastAPI / MLflow</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🖼️ [PromptSeg](https://github.com/chandresh080/promptseg)
+<h3><a href="https://github.com/chandresh080/promptseg">PromptSeg</a></h3>
+<sub>Computer vision · Parameter-efficient fine-tuning</sub>
 
-**Text-Guided Image Segmentation**
+Text-guided segmentation for drywall cracks and taping joints using CLIPSeg. Includes a pipeline for converting COCO annotations into masks and LoRA fine-tuning.
 
-A CLIPSeg-based segmentation pipeline for domain-specific visual concepts, with LoRA fine-tuning and custom mask annotation.
+**0.468 mIoU** with approximately 995K trainable parameters
 
-- 0.468 mIoU with approximately 995K trainable parameters
-
-<sub>Python · PyTorch · OpenCV · CLIPSeg · LoRA</sub>
+<sub>Python / PyTorch / OpenCV / CLIPSeg</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ [Turing Attention](https://github.com/chandresh080/turing-attention)
+<h3><a href="https://github.com/chandresh080/turing-attention">Turing Attention</a></h3>
+<sub>CUDA · GPU performance engineering</sub>
 
-**CUDA Attention Kernel Engineering**
+An inference-only attention forward pass for NVIDIA Turing (SM75), built around tiled computation and WMMA Tensor Core operations. Includes a PyTorch extension, correctness tests, benchmarks, and a Hugging Face integration example.
 
-Investigating attention-kernel implementations, GPU execution characteristics, memory behaviour, and performance trade-offs.
+The work focuses on adapting memory-efficient attention to Turing's hardware constraints. Performance claims are intentionally left to controlled benchmark results.
 
-<sub>C++ · CUDA · GPU Performance Engineering</sub>
+<sub>C++ / CUDA / PyTorch / WMMA</sub>
 
 </td>
 </tr>
 </table>
 
-## 👨‍💻 About
+## Experience
 
-Applied Machine Learning Engineer with research training in computer science and industry experience at Amazon. Interested in building and evaluating machine learning systems, especially across deep learning, reinforcement learning, NLP, and large language models.
+**Applied Scientist Intern, Amazon India (Amazon Music)**  
+*March 2026 to September 2026 | Bengaluru, India*
 
-## 💼 Experience
+- Built SyncCorrection, a deep-learning alignment model for lyric timestamp correction, achieving 85 ms median onset error and placing 97.1% of line starts within 500 ms.
+- Developed a dual-LLM annotation pipeline, evaluating seven models and reaching 73% evidence precision, 21 percentage points above baseline.
+- Improved contextual-bandit recommendations using multi-label feedback, reducing content repetition by 40% and increasing diversity by 25%.
 
-**Applied Scientist Intern | Amazon India, Amazon Music**  
-<sub>March 2026 to September 2026 · Bengaluru, India</sub>
-
-- **SyncCorrection:** Built a deep-learning alignment model for lyric timestamp correction, achieving 85 ms median onset error and placing 97.1% of line starts within 500 ms.
-- **FactRanker:** Developed a dual-LLM annotation pipeline and evaluated seven models, achieving 73% evidence precision, 21 percentage points above baseline.
-- **Recommendations:** Optimised contextual-bandit recommendations using multi-label feedback, reducing content repetition by 40% and increasing diversity by 25%.
-
-**Data Engineer Intern | Gramrite Solutions**  
-<sub>November 2022 to September 2023</sub>
+**Data Engineer Intern, Gramrite Solutions**  
+*November 2022 to September 2023*
 
 - Built data collection and preprocessing workflows using Python, SQL, and web scraping.
-- Evaluated TabTransformer, SAINT, and TabPFN against gradient-boosting baselines through comparative experiments.
+- Evaluated TabTransformer, SAINT, and TabPFN against gradient-boosting baselines.
 
-## 📚 Publications
+## Publications
 
-1. **A Contextual and Sequential Model for Biomedical Named Entity Recognition.**  
-   C. Pandey and R. Katarya, IHCI 2025, Springer LNCS, 2026. [Read paper](https://doi.org/10.1007/978-3-032-26349-0_35)
+- **A Contextual and Sequential Model for Biomedical Named Entity Recognition.** C. Pandey and R. Katarya, IHCI 2025, Springer LNCS, 2026. [DOI](https://doi.org/10.1007/978-3-032-26349-0_35)
+- **More Experts, Worse Dynamics: Inverse Scaling and Spectral Bias in Mixture-of-Experts State-Space Models.** C. Pandey, arXiv, 2026. [arXiv:2608.21840](https://arxiv.org/abs/2608.21840)
 
-2. **More Experts, Worse Dynamics: Inverse Scaling and Spectral Bias in Mixture-of-Experts State-Space Models.**  
-   C. Pandey, arXiv, 2026. [Read preprint](https://arxiv.org/abs/2608.21840)
-
-## 🧰 Technologies
+## Tools
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers">
-<img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA">
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
+<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,linux,docker,git" alt="Python, C++, PyTorch, Linux, Docker, Git">
 </p>
 
-**Core areas:** Predictive Modelling, Model Evaluation, NLP, LoRA/PEFT, Contextual Bandits, GRPO, Reward Engineering, Off-Policy Evaluation, Statistical Testing.
+**Also working with:** Hugging Face Transformers, Scikit-learn, SQL, CUDA, FastAPI, MLflow, PEFT, TRL.
 
-## 🏆 Highlights
+## Recognition
 
 - 1st Place, Amazon Music Hackathon 2026.
 - Leadership Recognition, Amazon Music, for a lyrics auto-fix demonstration.
-
----
-
-<div align="center">
-
-**📬 Open to applied ML, deep learning and reinforcement learning roles, research collaborations, and open-source contributions.**
-
-</div>
